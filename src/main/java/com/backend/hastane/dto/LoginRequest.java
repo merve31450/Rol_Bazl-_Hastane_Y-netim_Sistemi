@@ -1,9 +1,14 @@
 package com.backend.hastane.dto;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
-import jakarta.validation.constraints.Email;
-import jakarta.validation.constraints.NotBlank;
 
-public record LoginRequest(
-        @NotBlank @Email String email,
-        @NotBlank String password
-) {}
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class LoginRequest {
+   private String email;
+   private String password;
+}
